@@ -2,4 +2,4 @@ Installare Ruby on Rails su Ubuntu è molto semplice, basta usare apt, ma ... se
 
 # Utilizzo
 
-Aggiungere a ciascuno script i permessi di esecuzione. Eseguire tutti gli script in ordine numerico (01.., 02.., 03.., etc). Alcuni script non sono necessari, ma forniscono informazioni che potranno tornare utili in futuro.
+Aggiungere a ciascuno script i permessi di esecuzione. Eseguire tutti gli script in ordine numerico (01.., 02.., 03.., etc). Dopo il secondo script, eseguire il logout e subito dopo rieffettuare il login. Alcuni script non sono necessari, ma forniscono informazioni che potranno tornare utili in futuro.
